@@ -80,9 +80,11 @@ if (! function_exists('enabledLocales')) {
     {
         $locales = [];
         foreach (locales() as $locale) {
-            if (config('typicms.'.$locale.'.status') || request('preview')) {
-                $locales[] = $locale;
+            if (! config('typicms.'.$locale.'.status') && ! request('preview')) {
+                continue;
             }
+
+            $locales[] = $locale;
         }
 
         return $locales;
@@ -219,9 +221,11 @@ if (! function_exists('getPagesLinkedToModule')) {
 
         $pages = [];
         foreach (is_iterable($routes) ? $routes : [] as $page) {
-            if ($page instanceof Page && $page->module === $module) {
-                $pages[] = $page;
+            if (! $page instanceof Page || $page->module !== $module) {
+                continue;
             }
+
+            $pages[] = $page;
         }
 
         return $pages;
@@ -348,7 +352,7 @@ if (! function_exists('canonicalUrl')) {
             $build[$param] = $value;
         }
 
-        $query = $build !== [] ? '?'.http_build_query($build) : '';
+        $query = $build === [] ? '' : '?'.http_build_query($build);
 
         return url()->current().$query;
     }
