@@ -13,7 +13,11 @@ export default defineConfig({
                 silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'if-function'],
             },
         },
-        devSourcemap: true,
+    },
+    dev: {
+        sourcemap: {
+            css: true,
+        },
     },
     plugins: [
         laravel({
