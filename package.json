@@ -50,17 +50,16 @@
         "@uppy/locales": "^5.3.2",
         "@uppy/vue": "^4.0.1",
         "@uppy/xhr-upload": "^6.0.1",
+        "@vue-dnd-kit/core": "^3.1.0",
         "bootstrap": "^6.0.0-alpha.2",
         "cropperjs": "^2.3.1",
         "js-beautify": "^2.0.3",
         "mitt": "^3.0.1",
         "photoswipe": "^5.4.4",
-        "sl-vue-tree-next": "^0.0.14",
         "swiper": "^14.4.0",
         "tom-select": "^2.6.2",
         "vue": "^3.5.45",
-        "vue-i18n": "^11.4.18",
-        "vuedraggable": "^4.1.0"
+        "vue-i18n": "^11.4.18"
     },
     "devDependencies": {
         "@eslint/eslintrc": "^3.3.7",

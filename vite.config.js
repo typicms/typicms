@@ -34,6 +34,9 @@ export default defineConfig({
         }),
     ],
     resolve: {
+        alias: {
+            vue: 'vue/dist/vue.esm-bundler.js', // the admin app compiles its in-DOM template at runtime
+        },
         dedupe: ['@codemirror/autocomplete', '@codemirror/language', '@codemirror/state', '@codemirror/view', '@lezer/common', '@lezer/highlight'],
         preserveSymlinks: true, // keep symlinked paths instead of resolving them to their real location
     },
