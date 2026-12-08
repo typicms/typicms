@@ -9350,16 +9350,16 @@
         },
         {
             "name": "typicms/core",
-            "version": "17.0.62",
+            "version": "17.0.63",
             "source": {
                 "type": "git",
                 "url": "https://github.com/typicms/core.git",
-                "reference": "0fed780fe12ea8b211c54a3ea3c9a73249a0a9e2"
+                "reference": "ea64fba824982c8bb6b9dde7278e4002fef2102b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/typicms/core/zipball/0fed780fe12ea8b211c54a3ea3c9a73249a0a9e2",
-                "reference": "0fed780fe12ea8b211c54a3ea3c9a73249a0a9e2",
+                "url": "https://api.github.com/repos/typicms/core/zipball/ea64fba824982c8bb6b9dde7278e4002fef2102b",
+                "reference": "ea64fba824982c8bb6b9dde7278e4002fef2102b",
                 "shasum": ""
             },
             "require": {
@@ -9392,7 +9392,7 @@
             "description": "The core package of TypiCMS, containing the base architecture, services, and shared components used across all modules.",
             "support": {
                 "issues": "https://github.com/typicms/core/issues",
-                "source": "https://github.com/typicms/core/tree/17.0.62"
+                "source": "https://github.com/typicms/core/tree/17.0.63"
             },
             "funding": [
                 {
@@ -9400,8 +9400,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-08T09:19:28+00:00",
-            "published-time": "2026-12-08T09:20:40+00:00"
+            "time": "2026-12-08T10:24:39+00:00",
+            "published-time": "2026-12-08T10:37:51+00:00"
         },
         {
             "name": "typicms/form",
