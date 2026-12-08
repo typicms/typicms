@@ -49,6 +49,7 @@
         "ultrono/laravel-sitemap": "^10.0.0"
     },
     "require-dev": {
+        "baer-software/larabeacon": "^3.6",
         "barryvdh/laravel-debugbar": "^4.0.5",
         "barryvdh/laravel-ide-helper": "^3.5",
         "fakerphp/faker": "^1.24.1",
