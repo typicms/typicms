@@ -9357,12 +9357,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/typicms/core.git",
-                "reference": "52e15265bc4c36ba0c94b85f48fb446f91cb0b7f"
+                "reference": "e8c6e39084645a380a26b6c7a8a5b6eef3ad6759"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/typicms/core/zipball/52e15265bc4c36ba0c94b85f48fb446f91cb0b7f",
-                "reference": "52e15265bc4c36ba0c94b85f48fb446f91cb0b7f",
+                "url": "https://api.github.com/repos/typicms/core/zipball/e8c6e39084645a380a26b6c7a8a5b6eef3ad6759",
+                "reference": "e8c6e39084645a380a26b6c7a8a5b6eef3ad6759",
                 "shasum": ""
             },
             "require": {
@@ -9407,8 +9407,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-08T10:24:34+00:00",
-            "published-time": "2026-12-08T10:24:44+00:00"
+            "time": "2026-12-09T16:11:52+00:00",
+            "published-time": "2026-12-09T16:14:03+00:00"
         },
         {
             "name": "typicms/form",
