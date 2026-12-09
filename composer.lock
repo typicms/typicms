@@ -9282,16 +9282,16 @@
         },
         {
             "name": "typicms/bootforms",
-            "version": "dev-main",
+            "version": "dev-dev",
             "source": {
                 "type": "git",
                 "url": "https://github.com/typicms/bootforms.git",
-                "reference": "34b56cbca65e5343a687442ae78effcdaa2a45c0"
+                "reference": "71ce09125deb0e95fb2268782933aa468f91830e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/typicms/bootforms/zipball/34b56cbca65e5343a687442ae78effcdaa2a45c0",
-                "reference": "34b56cbca65e5343a687442ae78effcdaa2a45c0",
+                "url": "https://api.github.com/repos/typicms/bootforms/zipball/71ce09125deb0e95fb2268782933aa468f91830e",
+                "reference": "71ce09125deb0e95fb2268782933aa468f91830e",
                 "shasum": ""
             },
             "require": {
@@ -9304,7 +9304,6 @@
                 "phpunit/phpunit": "^11.0",
                 "rector/rector": "^2.0"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "laravel": {
@@ -9316,7 +9315,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "6.x-dev"
+                    "dev-dev": "6.x-dev"
                 }
             },
             "autoload": {
@@ -9338,10 +9337,10 @@
                     "email": "sdebacker@gmail.com"
                 }
             ],
-            "description": "Just a Formbuilder with some Bootstrap 5 specific conveniences. Remembers old input, retrieves error messages and handles all your boilerplate Bootstrap markup automatically.",
+            "description": "Just a Formbuilder with some Bootstrap 6 specific conveniences. Remembers old input, retrieves error messages and handles all your boilerplate Bootstrap markup automatically.",
             "support": {
                 "issues": "https://github.com/typicms/bootforms/issues",
-                "source": "https://github.com/typicms/bootforms/tree/main"
+                "source": "https://github.com/typicms/bootforms/tree/dev"
             },
             "funding": [
                 {
@@ -9349,8 +9348,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-28T11:09:43+00:00",
-            "published-time": "2026-11-28T11:09:48+00:00"
+            "time": "2026-12-09T12:56:32+00:00",
+            "published-time": "2026-12-09T12:56:38+00:00"
         },
         {
             "name": "typicms/core",
