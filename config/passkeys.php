@@ -35,7 +35,7 @@ return [
      */
     'relying_party' => [
         'name' => config('app.name'),
-        'id' => parse_url(config('app.url'), PHP_URL_HOST),
+        'id' => parse_url((string) config('app.url'), PHP_URL_HOST),
         'icon' => null,
     ],
 

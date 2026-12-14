@@ -246,6 +246,8 @@ if (! function_exists('feeds')) {
     function feeds(): Collection
     {
         $locale = config()->string('app.locale');
+
+        /** @var array<string, array{url: string, title: string}> $feeds */
         $feeds = [];
 
         foreach ((array) config('typicms.modules') as $module => $properties) {
