@@ -10,6 +10,7 @@
         "prod": "vite build",
         "production": "vite build",
         "lint": "eslint . --fix",
+        "lint:check": "eslint .",
         "icons": "~/Library/Python/3.9/bin/pyftsubset ./node_modules/lucide-static/font/lucide.woff2 --glyphs=home,user,newspaper,image,file-text,map-pin,calendar-range,key-round,grid-2-x-2,grip-vertical,square-dashed-text,tag,globe,file-image,shield-user,message-circle-question-mark,circle-user-round,settings,eye,corner-right-down,lock,folder,file,file-music,file-archive,file-video-2,circle-plus,x,pencil,file-down,arrow-left,chevron-down,chevron-right,chevron-left,chevron-up,users,menu,arrow-up,plus,minus,building,hash,message-square-quote,message-square-more,message-square-text,quote,external-link,log-out,mail,arrow-right,arrow-down,shuffle,handshake,shapes,cloud-upload,move,search,sheet --glyph-names --output-file=./resources/fonts/lucide-subset.woff2"
     },
     "dependencies": {
@@ -60,7 +61,6 @@
         "vue-i18n": "^11.4.18"
     },
     "devDependencies": {
-        "@eslint/eslintrc": "^3.3.7",
         "@eslint/js": "^10.0.1",
         "@typescript-eslint/eslint-plugin": "^8.72.1",
         "@typescript-eslint/parser": "^8.72.1",
