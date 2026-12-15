@@ -11,6 +11,8 @@
         "production": "vite build",
         "lint": "eslint . --fix",
         "lint:check": "eslint .",
+        "lint:scss": "stylelint \"packages/typicms/core/resources/**/*.scss\" --fix",
+        "lint:scss:check": "stylelint \"packages/typicms/core/resources/**/*.scss\"",
         "icons": "~/Library/Python/3.9/bin/pyftsubset ./node_modules/lucide-static/font/lucide.woff2 --glyphs=home,user,newspaper,image,file-text,map-pin,calendar-range,key-round,grid-2-x-2,grip-vertical,square-dashed-text,tag,globe,file-image,shield-user,message-circle-question-mark,circle-user-round,settings,eye,corner-right-down,lock,folder,file,file-music,file-archive,file-video-2,circle-plus,x,pencil,file-down,arrow-left,chevron-down,chevron-right,chevron-left,chevron-up,users,menu,arrow-up,plus,minus,building,hash,message-square-quote,message-square-more,message-square-text,quote,external-link,log-out,mail,arrow-right,arrow-down,shuffle,handshake,shapes,cloud-upload,move,search,sheet --glyph-names --output-file=./resources/fonts/lucide-subset.woff2"
     },
     "dependencies": {
@@ -75,6 +77,8 @@
         "lucide-static": "^1.69.0",
         "postcss": "^8.5.32",
         "sass-embedded": "^1.107.1",
+        "stylelint": "^18.2.0",
+        "stylelint-config-standard-scss": "^18.0.0",
         "vite": "^8.3.6",
         "vite-plugin-static-copy": "^4.1.1",
         "vue-eslint-parser": "^10.4.1"
