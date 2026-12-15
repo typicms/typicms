@@ -274,8 +274,8 @@ if (! function_exists('pageTemplates')) {
     {
         /** @var FileViewFinder $finder */
         $finder = View::getFinder();
-        $hints = $finder->getHints()['public'] ?? [];
-        $path = collect($hints)->map(fn (mixed $hint): string => (is_string($hint) ? $hint : '').'/pages')->first(
+        $templateDir = config()->string('typicms.template_dir', 'public');
+        $path = collect($finder->getPaths())->map(fn (string $viewPath): string => "{$viewPath}/{$templateDir}/pages")->first(
             fn (string $dir): bool => File::isDirectory($dir),
         );
 
@@ -307,8 +307,8 @@ if (! function_exists('pageSectionTemplates')) {
     {
         /** @var FileViewFinder $finder */
         $finder = View::getFinder();
-        $hints = $finder->getHints()['public'] ?? [];
-        $path = collect($hints)->map(fn (mixed $hint): string => (is_string($hint) ? $hint : '').'/pages')->first(
+        $templateDir = config()->string('typicms.template_dir', 'public');
+        $path = collect($finder->getPaths())->map(fn (string $viewPath): string => "{$viewPath}/{$templateDir}/pages")->first(
             fn (string $dir): bool => File::isDirectory($dir),
         );
 
