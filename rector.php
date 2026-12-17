@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Rector\Caching\ValueObject\Storage\FileCacheStorage;
 use Rector\Config\RectorConfig;
+use Rector\TypeDeclaration\Rector\StmtsAwareInterface\SafeDeclareStrictTypesRector;
 use RectorLaravel\Set\LaravelSetList;
 
 return RectorConfig::configure()
@@ -37,4 +38,7 @@ return RectorConfig::configure()
         typeDeclarations: true,
         privatization: true,
     )
+    ->withRules([
+        SafeDeclareStrictTypesRector::class,
+    ])
     ->withPhpSets();
