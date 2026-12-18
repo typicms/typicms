@@ -6,14 +6,6 @@ export default defineConfig({
     build: {
         chunkSizeWarningLimit: 3000,
     },
-    css: {
-        preprocessorOptions: {
-            scss: {
-                api: 'modern-compiler',
-                silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'if-function'],
-            },
-        },
-    },
     dev: {
         sourcemap: {
             css: true,
